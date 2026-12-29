@@ -1,7 +1,5 @@
 - name: ping the server 
   hosts: frontend
-  become: true
-  connection: yes
   tasks:
   - name: ping the server 
     ping: 
