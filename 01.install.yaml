@@ -9,5 +9,5 @@
   - name: enable and start nginx
     service:
       name: nginx
-      state: started
+      state: start
       enable: yes
