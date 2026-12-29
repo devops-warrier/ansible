@@ -3,5 +3,3 @@
   tasks:
   - name: ping the server 
     ping: 
-    debug:
-      msg: {{ ansible.facts }}

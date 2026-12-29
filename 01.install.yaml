@@ -1,0 +1,12 @@
+- name: ping the server 
+  hosts: frontend
+  tasks:
+  - name: installing nginx
+    package:
+      name: nginx
+      state: present
+  - name: enable and start nginx
+    service:
+      name: nginx
+      state: started
+      enable: yes
