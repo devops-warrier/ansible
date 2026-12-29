@@ -1,9 +1,7 @@
 - name: ping the server 
-  hosts: local
+  hosts: frontend
   become: true
   connection: yes
   tasks:
   - name: ping the server 
     ping: 
-    debug:
-      msg: {{ ping }}
